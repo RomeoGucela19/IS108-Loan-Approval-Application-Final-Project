@@ -1,0 +1,6 @@
+age,education,employment,credit_score,income,loan_amount,approved
+25,Bachelors,Employed,650,50000,15000,1
+40,Highschool,Self-employed,580,40000,10000,0
+30,Masters,Employed,720,80000,20000,1
+22,Bachelors,Unemployed,560,20000,5000,0
+55,Masters,Employed,690,120000,30000,1
